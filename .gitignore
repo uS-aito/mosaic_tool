@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# External model assets (not checked in)
+models/
+*.onnx
+
+# OS / editor
+.DS_Store
+
+# ViT models
+mosaic_tool/models/

@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m pytest)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(python3 -c \"import pytest, pytestqt; print\\('pytest', pytest.__version__, '| pytest-qt', pytestqt.__name__, 'OK'\\)\")",
+      "Bash(python3 -c \"from mosaic_tool import config; print\\('range', config.MIN_BLOCK_SIZE, config.MAX_BLOCK_SIZE\\); print\\('enc', config.DEFAULT_ENCODER_PATH\\); print\\('fmts', config.SUPPORTED_IMAGE_EXTENSIONS\\); print\\('colors', config.DEFAULT_OVERLAY_COLORS\\)\")",
+      "Bash(python3 -c \"import pytest; print\\('pytest', pytest.__version__\\)\")",
+      "Bash(grep -E \"\\\\.\\(py|toml\\)$\")",
+      "Bash(python3 -m pytest -q)",
+      "Bash(python -m pytest)",
+      "Bash(python -m pip show numpy)",
+      "Bash(python -m pip install numpy)",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -m pip install opencv-python-headless --quiet)",
+      "Bash(python3 -c \"import onnxruntime; print\\('onnxruntime available'\\)\")",
+      "Bash(python3 -c \"import numpy; print\\('numpy', numpy.__version__\\)\")",
+      "Bash(python3 -m pytest tests/test_segmentation_service.py -q)",
+      "Bash(python3 -m pytest tests/ -q)",
+      "Bash(python3 -c \"import mosaic_tool.domain.segmentation_service as s; print\\('module imports OK without onnxruntime installed'\\)\")",
+      "Bash(python -c \"import PySide6, pytestqt; print\\('deps ok'\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -m pytest tests/test_inference_worker.py -q)",
+      "Bash(python -m pytest -q)",
+      "Bash(python -m pytest tests/test_session_controller.py -q)",
+      "Bash(python -c \"from mosaic_tool.app_layer.session_controller import SessionController, Status; print\\('import OK'\\)\")",
+      "Bash(python3 -m pytest tests/test_session_controller.py -q -k \"encode or stale or supersed or apply or undo or reset or gat or bounds or save\")",
+      "Bash(QT_QPA_PLATFORM=offscreen python3 -m pytest -q)",
+      "Bash(QT_QPA_PLATFORM=offscreen python3 -m pytest)",
+      "Bash(QT_QPA_PLATFORM=offscreen python -m pytest tests/test_wiring.py -q)",
+      "Bash(QT_QPA_PLATFORM=offscreen python -m pytest -q)",
+      "Bash(QT_QPA_PLATFORM=offscreen python -m pytest)",
+      "Bash(QT_QPA_PLATFORM=offscreen python3 -m pytest --collect-only -q)"
+    ]
+  }
+}
